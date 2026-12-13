@@ -1,0 +1,6 @@
+{
+  "name": "شارع سيول — Seoul Street",
+  "description": "مطعم ومتجر المأكولات الكورية الأصيلة في مصر — قائمة تفاعلية بتقنية تحضير الأطباق الحية ومتجر متكامل بالأسعار المصرية وخيارات دفع محلية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
